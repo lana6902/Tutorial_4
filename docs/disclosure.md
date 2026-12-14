@@ -16,4 +16,4 @@ The format (copy the shape, not the words):
 ```
 
 ## My log
-
+- W04 · GitHub Copilot CLI (Auto) + Claude Code (Opus 5.5) · Used for: Claude ran setup steps (canary, private folder, install fixes) and explained the slides; Copilot ran my sandbox tests and the commit · Checked by: reading every output myself
